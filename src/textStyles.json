@@ -1,0 +1,247 @@
+{
+  "fileName": "AracariRevolve - Design System",
+  "textStyles": [
+    {
+      "name": "Title/H1 Title",
+      "fontFamily": "Inter Display",
+      "fontWeight": "Medium",
+      "fontSize": 56,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Title/H2 Title",
+      "fontFamily": "Inter Display",
+      "fontWeight": "Medium",
+      "fontSize": 48,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Title/H3 Title",
+      "fontFamily": "Inter Display",
+      "fontWeight": "Medium",
+      "fontSize": 40,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Title/H4 Title",
+      "fontFamily": "Inter Display",
+      "fontWeight": "Medium",
+      "fontSize": 32,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -0.5
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Title/H5 Title",
+      "fontFamily": "Inter Display",
+      "fontWeight": "Medium",
+      "fontSize": 24,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Title/H6 Title",
+      "fontFamily": "Inter Display",
+      "fontWeight": "Medium",
+      "fontSize": 20,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Label/X Large",
+      "fontFamily": "Inter",
+      "fontWeight": "Medium",
+      "fontSize": 24,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1.5
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Label/Large",
+      "fontFamily": "Inter",
+      "fontWeight": "Medium",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1.5
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Label/Medium",
+      "fontFamily": "Inter",
+      "fontWeight": "Medium",
+      "fontSize": 16,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1.100000023841858
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Label/Small",
+      "fontFamily": "Inter",
+      "fontWeight": "Medium",
+      "fontSize": 14,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -0.6000000238418579
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Label/X Small",
+      "fontFamily": "Inter",
+      "fontWeight": "Medium",
+      "fontSize": 12,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Paragraph/X Large",
+      "fontFamily": "Inter",
+      "fontWeight": "Regular",
+      "fontSize": 24,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1.5
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Paragraph/Large",
+      "fontFamily": "Inter",
+      "fontWeight": "Regular",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1.5
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Paragraph/Medium",
+      "fontFamily": "Inter",
+      "fontWeight": "Regular",
+      "fontSize": 16,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1.100000023841858
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Paragraph/Small",
+      "fontFamily": "Inter",
+      "fontWeight": "Regular",
+      "fontSize": 14,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -0.6000000238418579
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Paragraph/X Small",
+      "fontFamily": "Inter",
+      "fontWeight": "Regular",
+      "fontSize": 12,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 0
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Subheading/Medium",
+      "fontFamily": "Inter",
+      "fontWeight": "Medium",
+      "fontSize": 16,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 6
+      },
+      "textCase": "UPPER"
+    },
+    {
+      "name": "Subheading/Small",
+      "fontFamily": "Inter",
+      "fontWeight": "Medium",
+      "fontSize": 14,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 6
+      },
+      "textCase": "UPPER"
+    },
+    {
+      "name": "Subheading/X Small",
+      "fontFamily": "Inter",
+      "fontWeight": "Medium",
+      "fontSize": 12,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 4
+      },
+      "textCase": "UPPER"
+    },
+    {
+      "name": "Subheading/2X Small",
+      "fontFamily": "Inter",
+      "fontWeight": "Medium",
+      "fontSize": 11,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": 2
+      },
+      "textCase": "UPPER"
+    },
+    {
+      "name": "Docs/Label",
+      "fontFamily": "Inter",
+      "fontWeight": "Medium",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1.5
+      },
+      "textCase": "ORIGINAL"
+    },
+    {
+      "name": "Docs/Paragraph",
+      "fontFamily": "Inter",
+      "fontWeight": "Regular",
+      "fontSize": 18,
+      "letterSpacing": {
+        "unit": "PERCENT",
+        "value": -1.5
+      },
+      "textCase": "ORIGINAL"
+    }
+  ]
+}
